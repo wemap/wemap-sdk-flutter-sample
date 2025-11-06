@@ -569,10 +569,10 @@ packages:
     dependency: "direct main"
     description:
       name: wemap_sdk_flutter
-      sha256: "0a1cde599d0d1f6ee1543fe25e76583398ef2fd81cffeb7f3dead3249961d875"
+      sha256: b5107f685b0ac4e122f1cd0612b873d8bc0283a5672bb3fc1e74b2bab9d5206b
       url: "https://onepub.dev/api/supddavuhn/"
     source: hosted
-    version: "0.23.0"
+    version: "0.26.0"
   yaml:
     dependency: transitive
     description:
