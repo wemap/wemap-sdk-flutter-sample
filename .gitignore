@@ -44,5 +44,8 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
+# Android build outputs
+/android/build/
+
 # FVM Version Cache
 .fvm/

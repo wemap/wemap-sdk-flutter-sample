@@ -28,6 +28,12 @@ class MapContainer extends StatelessWidget {
 
   void _onMapReady(MapData mapData, MapManager mapManager) {
     // what ever to do, the map is ready
+    mapManager.getUserLocationStream().listen((coordinate){
+      print("user location coordinate ==> $coordinate");
+    });
+    mapManager.getUserAttitudeStream().listen((attitude){
+      print("user orientation ==> ${attitude.headingDegrees}");
+    });
   }
 
   void _onBuildingFocusChanged(Building? building) {
