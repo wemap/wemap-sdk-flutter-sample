@@ -16,29 +16,29 @@ PODS:
   - webview_flutter_wkwebview (0.0.1):
     - Flutter
     - FlutterMacOS
-  - wemap_sdk_flutter (0.26.1):
+  - wemap_sdk_flutter (0.26.2):
     - Flutter
-    - WemapGeoARSDK (= 0.26.0)
-    - WemapMapSDK (= 0.26.0)
-    - WemapPositioningSDK/GPS (= 0.26.0)
-    - WemapPositioningSDK/VPSARKit (= 0.26.0)
-  - WemapCoreSDK (0.26.0):
+    - WemapGeoARSDK (= 0.26.4)
+    - WemapMapSDK (= 0.26.4)
+    - WemapPositioningSDK/GPS (= 0.26.4)
+    - WemapPositioningSDK/VPSARKit (= 0.26.4)
+  - WemapCoreSDK (0.26.4):
     - Alamofire (~> 5.10.0)
     - RxCocoa (~> 6.9.0)
     - RxRelay (~> 6.9.0)
     - RxSwift (~> 6.9.0)
     - Turf (~> 4.0.0)
-  - WemapGeoARSDK (0.26.0):
-    - WemapCoreSDK (~> 0.26.0)
-  - WemapMapSDK (0.26.0):
+  - WemapGeoARSDK (0.26.4):
+    - WemapCoreSDK (~> 0.26.4)
+  - WemapMapSDK (0.26.4):
     - MapLibre (~> 6.19.3)
-    - WemapCoreSDK (~> 0.26.0)
+    - WemapCoreSDK (~> 0.26.4)
     - Zip (~> 2.1)
-  - WemapPositioningSDK/GPS (0.26.0):
-    - WemapCoreSDK (~> 0.26.0)
-  - WemapPositioningSDK/VPSARKit (0.26.0):
+  - WemapPositioningSDK/GPS (0.26.4):
+    - WemapCoreSDK (~> 0.26.4)
+  - WemapPositioningSDK/VPSARKit (0.26.4):
     - RxSwift (~> 6.9.0)
-    - WemapCoreSDK (~> 0.26.0)
+    - WemapCoreSDK (~> 0.26.4)
   - Zip (2.1.2)
 
 DEPENDENCIES:
@@ -86,11 +86,11 @@ SPEC CHECKSUMS:
   RxSwift: 31649ace6aceeb422e16ff71c60804f9c3281ed9
   Turf: c9eb11a65d96af58cac523460fd40fec5061b081
   webview_flutter_wkwebview: 8ebf4fded22593026f7dbff1fbff31ea98573c8d
-  wemap_sdk_flutter: 47c8e64e27b4cdf53b2de8fcbd8b4281e5cc53c7
-  WemapCoreSDK: a9d0d98319eee6d98fa24152ca63e73761de7a51
-  WemapGeoARSDK: a8424c0636b5037633d3791f1a7e9cb8cf92a963
-  WemapMapSDK: a5eb0ac7bfebf1a36bd1a738cec99bc4c3150b9e
-  WemapPositioningSDK: 26b994ae475e58cbb56b64b8d32a6ef2c590302a
+  wemap_sdk_flutter: c02d1fb45f92aa25e6a4fe621e9ddf09aa42c29e
+  WemapCoreSDK: 7f97f8586a50e5371c3b37e674181120961a02a5
+  WemapGeoARSDK: 668e19889311151b96953476aa010753e46d2089
+  WemapMapSDK: 74bd6e369a92661f5de017265acd97c5eb466a52
+  WemapPositioningSDK: d1c6e79d060ac946647c33d0e63a8a3f6e6119dc
   Zip: b3fef584b147b6e582b2256a9815c897d60ddc67
 
 PODFILE CHECKSUM: d47b3668ee07ffe957578e3ac2e7639c520bbc12
