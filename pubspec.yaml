@@ -35,9 +35,8 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.2
-  wemap_sdk_flutter:
-    hosted: https://onepub.dev/api/supddavuhn/
-    version: ^0.27.1
+
+  wemap_sdk_flutter: ^0.29.0
 
 dev_dependencies:
   flutter_test:
@@ -60,7 +59,6 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
-
   # To add assets to your application, add an assets section, like this:
   # assets:
   #   - images/a_dot_burr.jpeg
@@ -91,3 +89,6 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/custom-fonts/#from-packages
+
+  config:
+    enable-swift-package-manager: true

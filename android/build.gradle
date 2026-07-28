@@ -1,10 +1,3 @@
-buildscript {
-    repositories {
-        google()
-        mavenCentral()
-    }
-}
-
 allprojects {
     apply plugin: 'kotlinx-serialization'
 }
@@ -13,13 +6,8 @@ allprojects {
     repositories {
         google()
         mavenCentral()
-        maven { url "https://dist.nao-cloud.com/android/maven/" }
         maven {
-            url "s3://mobile-dev.getwemap.com/wemap/sdk/android"
-            credentials(AwsCredentials) {
-                accessKey  String.valueOf(System.getenv("AWS_ACCESS_KEY_ID")) // put your access key here or export it as an env variable
-                secretKey  String.valueOf(System.getenv("AWS_SECRET_ACCESS_KEY")) // put your secret key here or export it as an env variable
-            }
+            url "https://s3.eu-west-1.amazonaws.com/mobile.getwemap.com/releases/android"
         }
     }
 }

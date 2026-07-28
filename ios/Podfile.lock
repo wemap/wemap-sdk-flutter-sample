@@ -1,97 +1,21 @@
 PODS:
-  - Alamofire (5.11.2)
   - Flutter (1.0.0)
   - flutter_tts (0.0.1):
     - Flutter
-  - MapLibre (6.23.0)
-  - permission_handler_apple (9.3.0):
-    - Flutter
-  - RxCocoa (6.9.0):
-    - RxRelay (= 6.9.0)
-    - RxSwift (= 6.9.0)
-  - RxRelay (6.9.0):
-    - RxSwift (= 6.9.0)
-  - RxSwift (6.9.0)
-  - Turf (4.0.0)
-  - webview_flutter_wkwebview (0.0.1):
-    - Flutter
-    - FlutterMacOS
-  - wemap_sdk_flutter (0.27.1):
-    - Flutter
-    - WemapGeoARSDK (= 0.27.0)
-    - WemapMapSDK (= 0.27.0)
-    - WemapPositioningSDK/GPS (= 0.27.0)
-    - WemapPositioningSDK/VPSARKit (= 0.27.0)
-  - WemapCoreSDK (0.27.0):
-    - Alamofire (~> 5.11.0)
-    - RxCocoa (~> 6.9.0)
-    - RxRelay (~> 6.9.0)
-    - RxSwift (~> 6.9.0)
-    - Turf (~> 4.0.0)
-  - WemapGeoARSDK (0.27.0):
-    - WemapCoreSDK (~> 0.27.0)
-  - WemapMapSDK (0.27.0):
-    - MapLibre (~> 6.23.0)
-    - WemapCoreSDK (~> 0.27.0)
-    - Zip (~> 2.1)
-  - WemapPositioningSDK/GPS (0.27.0):
-    - WemapCoreSDK (~> 0.27.0)
-  - WemapPositioningSDK/VPSARKit (0.27.0):
-    - RxSwift (~> 6.9.0)
-    - WemapCoreSDK (~> 0.27.0)
-  - Zip (2.1.2)
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
   - flutter_tts (from `.symlinks/plugins/flutter_tts/ios`)
-  - permission_handler_apple (from `.symlinks/plugins/permission_handler_apple/ios`)
-  - webview_flutter_wkwebview (from `.symlinks/plugins/webview_flutter_wkwebview/darwin`)
-  - wemap_sdk_flutter (from `.symlinks/plugins/wemap_sdk_flutter/ios`)
-
-SPEC REPOS:
-  https://github.com/wemap/cocoapods-specs.git:
-    - WemapCoreSDK
-    - WemapGeoARSDK
-    - WemapMapSDK
-    - WemapPositioningSDK
-  trunk:
-    - Alamofire
-    - MapLibre
-    - RxCocoa
-    - RxRelay
-    - RxSwift
-    - Turf
-    - Zip
 
 EXTERNAL SOURCES:
   Flutter:
     :path: Flutter
   flutter_tts:
     :path: ".symlinks/plugins/flutter_tts/ios"
-  permission_handler_apple:
-    :path: ".symlinks/plugins/permission_handler_apple/ios"
-  webview_flutter_wkwebview:
-    :path: ".symlinks/plugins/webview_flutter_wkwebview/darwin"
-  wemap_sdk_flutter:
-    :path: ".symlinks/plugins/wemap_sdk_flutter/ios"
 
 SPEC CHECKSUMS:
-  Alamofire: 400275dd1c6d87d95a041861d2a59da4b520a203
   Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
-  flutter_tts: b88dbc8655d3dc961bc4a796e4e16a4cc1795833
-  MapLibre: c0fcafabb341f230657d959970c6eb47fb55750e
-  permission_handler_apple: 4ed2196e43d0651e8ff7ca3483a069d469701f2d
-  RxCocoa: ac16414696ae706516be3e1ab00fcce5bdc9be8a
-  RxRelay: 6b0c930e5cef57d5fe2032571e5e65b78e3cbdb1
-  RxSwift: 31649ace6aceeb422e16ff71c60804f9c3281ed9
-  Turf: c9eb11a65d96af58cac523460fd40fec5061b081
-  webview_flutter_wkwebview: 8ebf4fded22593026f7dbff1fbff31ea98573c8d
-  wemap_sdk_flutter: fa19f7c03c68d99138fea37097e911aa81f40499
-  WemapCoreSDK: 5a94b009cff509fa65c1b78be58f23244ae9f4d0
-  WemapGeoARSDK: ebc351d4ad19665fac2bd03e7b639b7145ba7168
-  WemapMapSDK: c099804561a2be9f3acc95607b6de6f9cf9602f9
-  WemapPositioningSDK: 74d3e57bba9f36d30f28684003cdd82cf1a61af4
-  Zip: b3fef584b147b6e582b2256a9815c897d60ddc67
+  flutter_tts: 35ac3c7d42412733e795ea96ad2d7e05d0a75113
 
 PODFILE CHECKSUM: d47b3668ee07ffe957578e3ac2e7639c520bbc12
 
