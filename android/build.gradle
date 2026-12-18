@@ -1,13 +1,13 @@
 allprojects {
-    apply plugin: 'kotlinx-serialization'
-}
-
-allprojects {
     repositories {
         google()
         mavenCentral()
+        // Wemap Maven repository, asked only for the Wemap SDK artifacts
         maven {
             url "https://s3.eu-west-1.amazonaws.com/mobile.getwemap.com/releases/android"
+            content {
+                includeGroupByRegex("com\\.getwemap(\\..*)?")
+            }
         }
     }
 }

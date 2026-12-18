@@ -27,9 +27,11 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-	<string>camera required for this feature</string>
+	<string>The camera is used by the Visual Positioning System (VPS) and augmented reality to locate you precisely.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Your location is used only while the app is open, to show where you are and guide you. It is never used in the background.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>position required for this feature</string>
+	<string>Your location is used to show where you are on the map and to guide you to your destination.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
